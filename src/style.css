@@ -164,3 +164,32 @@ button:hover {
     grid-template-columns: 1fr;
   }
 }
+
+.oficina{
+  background-color: #c1c1c4;
+  padding: 20px;
+  border-radius: 50px;
+}
+
+.parteSuperior{
+  display: flex;
+  gap: 20px;
+}
+
+strong{  
+  height: 30px;
+  background-color: #c389f3;
+  color: #553e81;
+  border-radius: 20px;
+}
+
+.excluirOficina{
+  width: 50px;
+  background-color: rgb(247, 111, 111);
+}
+
+.editarOficina{
+  width: 50px;
+  background-color: rgb(185, 255, 255);
+}
+
